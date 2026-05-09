@@ -1,5 +1,7 @@
-SUMA        X           Y
-0           20          40
-20          20          40
-20          1620        40
-60.5        1620        40
+suma=0
+x=20
+suma=suma+x
+y=40
+x=x+y**2
+suma=suma+x/y
+print(f"El valor de la suma es: {suma}")
